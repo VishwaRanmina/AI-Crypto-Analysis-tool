@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Analysis Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        input, button { padding: 10px; margin: 5px; }
+        .result { margin-top: 20px; white-space: pre-wrap; background: #f4f4f4; padding: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Crypto Analysis AI Tool</h1>
+    
+    <div>
+        <h3>Analyze Coins</h3>
+        <input type="text" id="analyzeCoins" placeholder="Enter coins comma separated e.g., bitcoin, ethereum">
+        <button onclick="analyzeCoins()">Analyze</button>
+    </div>
+    
+    <div>
+        <h3>Compare Coins</h3>
+        <input type="text" id="compareCoins" placeholder="Enter coins comma separated e.g., bitcoin, ethereum">
+        <button onclick="compareCoins()">Compare</button>
+    </div>
+    
+    <div class="result" id="result"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
